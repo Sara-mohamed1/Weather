@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:200,300,400,500,600,700,800,900" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700,800" rel="stylesheet">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>weather</title>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg ">
+        <div class="container-fluid">
+
+            <div class="loogo d-flex">
+                <img class="" src="./images/logo.png" alt="">
+
+                <div class="logo-content">
+                    <h1>weather</h1>
+                    <small>tagline goes here</small>
+                </div>
+            </div>
+
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav  mb-2 mb-lg-0">
+
+                    <li class="nav-item  pe-2">
+                        <a class="nav-link ps-4 pe-4 " aria-current="page" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item  pe-2">
+                        <a class="nav-link  ps-4 pe-4" href="#">News</a>
+                    </li>
+                    <li class="nav-item  pe-2">
+                        <a class="nav-link ps-4 pe-4" href="#">Live cameras</a>
+                    </li>
+                    <li class="nav-item pe-2">
+                        <a class="nav-link  ps-4 pe-4" href="#">Photos</a>
+                    </li>
+                    <li class="nav-item  pe-2">
+                        <a class="nav-link  ps-4 pe-4" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <main class="main-contect pb-5">
+        <div class="container">
+            <form class="contact-location">
+                <input type="text" placeholder="Home -> contact" id="search">
+
+            </form>
+        </div>
+
+        <div class="container ">
+            <div class="row justify-content-evenly">
+
+                <div class=" col-md-5 p-0 border-3 m-0 spice ">
+
+                    <div class="contact-details">
+                        <div class="map" data-latitude="-6.897789" data-longitude="107.621735"></div>
+                        <div class="contact-info">
+                            <address class="d-flex">
+                                <img class="position-relative"
+                                    src="https://routeweather.netlify.app/images/icon-marker@2x.png" alt="" width="12"
+                                    height="19">
+                                <p>Company Name INC. <br>
+                                    2803 Avenue Street, Los Angeles</p>
+                            </address>
+
+                            <a href="#">
+                                <img class="me-2" src="https://routeweather.netlify.app/images/icon-phone@2x.png" alt=""
+                                    width="19" height="19">+1 800 314 235</a>
+                            <a href="#">
+                                <img class="me-2" src="https://routeweather.netlify.app/images/icon-envelope@2x.png"
+                                    alt="" width="16" height="12">contact@companyname.com</a>
+                        </div>
+                    </div>
+
+                </div>
+
+
+
+
+                <div class="col-12 col-md-5 col-md-offest-2 ms-5">
+                    <h2 class="column-title">Contact us</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Commodi consectetur inventore ducimus,
+                        facilis, numquam id soluta omnis eius recusandae nesciunt vero repellat harum cum. Nisi facilis
+                        odit hic, ipsum sed!</p>
+
+                    <form class="contact-form">
+                        <div class="row">
+                            <div class="col-md-6"><input type="text" placeholder="Your name..."></div>
+                            <div class="col-md-6"><input type="text" placeholder="Email Addresss..."></div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6"><input type="text" placeholder="Company name..."></div>
+                            <div class="col-md-6"><input type="text" placeholder="Website..."></div>
+                        </div>
+                        <textarea name="" placeholder="Message..."></textarea>
+                        <div class="submit-form">
+                            <input class="position-relative" type="submit" placeholder="Send message">
+                        </div>
+                    </form>
+
+
+
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+
+    </main>
+
+
+
+    <!-- footer -->
+
+    <footer class="site-footer m-0">
+        <div class="container m-0">
+            <div class="row m-0">
+                <div class="col-md-8">
+
+
+                    <form class="find-location sub position-relative">
+                        <input type="text" placeholder="Enter your email to subscribe..." id="search">
+                        <input type="submit" value="Subscribe">
+                    </form>
+                    <p class="day fs-6 position-relative pt-4 sub"> Copyright 2014 Company name. Designed by
+                        Themezy. All rights reserved</p>
+
+
+                </div>
+                <div class="col-md-3 col-md-offset-1">
+                    <div class="social-links d-flex justify-content-center position-relative ">
+                        <a class="p-2 m-1" href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a class="p-2 m-1" href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a class="p-2 m-1" href="#"><i class="fa-brands fa-google-plus-g"></i></a>
+                        <a class="p-2 m-1" href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+    </footer>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
